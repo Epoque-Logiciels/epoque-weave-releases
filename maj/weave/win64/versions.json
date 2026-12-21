@@ -85,7 +85,19 @@
       "url_signature": "https://github.com/Epoque-Logiciels/epoque-weave-releases/releases/download/v0.2.8-alpha/Epoque-Weave-0.2.8-alpha-win64.zip.asc",
       "url_notes": "https://epoque-weave.com/releases/0.2.8-alpha",
       "octets": 51309076
+    },
+    {
+      "version": "0.2.9-alpha",
+      "date": "2026-12-21",
+      "canal": "beta",
+      "schema_min": 1,
+      "schema_max": 1,
+      "url_archive": "https://github.com/Epoque-Logiciels/epoque-weave-releases/releases/download/v0.2.9-alpha/Epoque-Weave-0.2.9-alpha-win64.zip",
+      "sha256": "3dc4fb8429e97cf53abd6319742bb5ab22d79f7dd0f9e58c381d0084bc15835e",
+      "url_signature": "https://github.com/Epoque-Logiciels/epoque-weave-releases/releases/download/v0.2.9-alpha/Epoque-Weave-0.2.9-alpha-win64.zip.asc",
+      "url_notes": "https://epoque-weave.com/releases/0.2.9-alpha",
+      "octets": 52089052
     }
   ],
-  "emission": 1
+  "emission": 2
 }
